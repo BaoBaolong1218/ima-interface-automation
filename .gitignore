@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.saz
+*.har
+.env*
+config.json
+captures/
+runs/
+vendor/
+*.docx
+*.pdf
+*-pending.json
+*-result.json
+state.json

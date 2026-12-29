@@ -1,0 +1,11 @@
+{
+  "capture_path": "./captures/current.saz",
+  "knowledge_base_name": "请填写目标账号中的知识库名称",
+  "node": "node",
+  "folder_prefix": "接口测试 - ",
+  "model_id": "official_1",
+  "model_type": 1,
+  "parse_timeout_seconds": 1200,
+  "qa_timeout_seconds": 1800,
+  "poll_seconds": 15
+}
